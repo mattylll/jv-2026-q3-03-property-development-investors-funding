@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/jv-2026-q3-03-property-development-investors-funding/sitemap.xml
